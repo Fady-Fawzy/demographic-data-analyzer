@@ -1,3 +1,16 @@
 # Demographic Data Analyzer
 
-This is the boilerplate for the Demographic Data Analyzer project. Instructions for building your project can be found at https://www.freecodecamp.org/learn/data-analysis-with-python/data-analysis-with-python-projects/demographic-data-analyzer
+Analyzes the 1994 US Census (Adult) dataset with Pandas to answer questions about race, education, salary, working hours and country of origin.
+
+Completed as part of the freeCodeCamp **Data Analysis with Python** certification. The project brief and the unit tests in `test_module.py` come from freeCodeCamp; the solution in `demographic_data_analyzer.py` is mine.
+
+## Tech
+
+Python · pandas
+
+## Run it
+
+```bash
+pip install -r requirements.txt
+python main.py   # runs the solution and the unit tests
+```
